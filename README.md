@@ -1,7 +1,8 @@
-## Hi there 👋
+# Hi, I'm Emma ✨
+📚 Bachelor in Web Development and an AP Graduate in Multimedia Design
+🌱 I enjoy making user friendly projects
+💼 I am open for work
 
-# 💫 About Me:
-I have a bachelor in Web Development and an AP Graduate in Multimedia Design
 
 
 ## 🌐 Socials:
